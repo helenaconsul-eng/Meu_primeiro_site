@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="topo">
+    <div class="container">
+      <h1 style="font-size: 2.8rem;">Meu Site</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#favoritos">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre">
+      <h2 style="font-size: 2.1rem;">Sobre mim</h2>
+      <img id="foto-perfil" src="https://i.pinimg.com/736x/90/d5/9c/90d59cc1dbdf4afacad1a14104a3262e.jpg" alt="Imagem de perfil" style="width: 280px; height: 280px; object-fit: cover; border-radius: 20px; border: 2px solid #000; display: block; margin-bottom: 14px;">
+      <p>Olá! Sou Helena, estou aprendendo a criar sites e estudo no Senai.</p>
+      <button id="botao-mensagem" type="button">Clique aqui</button>
+      <p id="mensagem" aria-live="polite">Aqui vai aparecer uma mensagem.</p>
+    </section>
+
+    <section id="favoritos">
+      <h2 style="font-size: 2.1rem;">Meus favoritos</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 style="font-size: 1.5rem;">Música</h3>
+          <p>Gosto de ouvir rock e musicas em ingles por exemplo : falling in reverse.</p>
+          
+          <!-- Botão para controlar apenas o áudio -->
+          <button id="btn-musica" type="button" style="margin-top: 10px; padding: 8px 16px; cursor: pointer;">
+            ▶ Tocar Música
+          </button>
+
+          <!-- Player invisível do YouTube -->
+          <div id="player-invisivel" style="display: none;"></div>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size: 1.5rem;">Jogos</h3>
+          <p>Gosto de jogar freefire, Mortal combat,e roblox.</p>
+
+          <!-- Botão que abre o site do Roblox em uma nova aba -->
+          <a href="https://www.roblox.com" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; padding: 8px 16px; background-color: #000; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold;">
+            🎮 Abrir Roblox
+          </a>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size: 1.5rem;">Tecnologia</h3>
+          <p>Quero aprender a criar meus sites.</p>
+
+          <!-- Botão que abre o Instagram do @lulaoficial em uma nova aba -->
+          <a href="https://www.instagram.com/lulaoficial/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; padding: 8px 16px; background-color: #000; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold;">
+            📸 Abrir @lulaoficial
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito por Helena nas aulas de Web.</p>
+    <p>‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙‿̩͙⊱༒︎༻♱༺༒︎⊰</p>
+  </footer>
+
+  <!-- Carrega a API do YouTube -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+</body>
+</html>
